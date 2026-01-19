@@ -1,0 +1,95 @@
+/* Default Light Theme */
+:root {
+    --bg-color: #f4f4f4;
+    --text-color: #000;
+    --sidebar-color: #2c3e50;
+    --card-color: #ffffff;
+    --header-color: #3498db;
+}
+
+/* Dark Theme */
+.dark-theme {
+    --bg-color: #1e1e1e;
+    --text-color: #ffffff;
+    --sidebar-color: #000;
+    --card-color: #2c2c2c;
+    --header-color: #444;
+}
+
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Grid Layout */
+.dashboard {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 40px;
+    grid-template-areas:
+        "sidebar header"
+        "sidebar content"
+        "sidebar footer";
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    grid-area: sidebar;
+    background-color: var(--sidebar-color);
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 15px 0;
+}
+
+/* Header */
+.header {
+    grid-area: header;
+    background-color: var(--header-color);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.header button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+/* Content */
+.content {
+    grid-area: content;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-color);
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+/* Footer */
+.footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 10px;
+    background-color: #ccc;
+}
